@@ -10,10 +10,10 @@ Project focused on predicting HDD failures 7 days in advance using **Backblaze H
 ---
 
 ## 🚀 Key Achievements
-*   **Recall: 0.93** — Successfully identified **93%** of failing drives before the actual crash.
-*   **Target Engineering** — Implemented a 7-day look-ahead window to capture degradation patterns.
-*   **Advanced Feature Engineering** — Created rolling statistics (Mean, Std, Diffs) that significantly outperformed raw S.M.A.R.T. metrics.
-*   **Business-Driven Optimization** — Tuned the decision threshold to **0.2287** to minimize catastrophic False Negatives.
+*   **Recall: 0.93** - Successfully identified **93%** of failing drives before the actual crash.
+*   **Target Engineering** - Implemented a 7-day look-ahead window to capture degradation patterns.
+*   **Advanced Feature Engineering** - Created rolling statistics (Mean, Std, Diffs) that significantly outperformed raw S.M.A.R.T. metrics.
+*   **Business-Driven Optimization** - Tuned the decision threshold to **0.2287** to minimize catastrophic False Negatives.
 
 ---
 
