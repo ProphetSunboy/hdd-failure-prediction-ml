@@ -27,7 +27,7 @@ The model demonstrates high sensitivity to failures. In the test set, **52 out o
 </p>
 
 ### 2. Precision-Recall & Threshold Tuning
-Predictive maintenance is a high-imbalance task. We deliberately sacrifice Precision to ensure maximum data safety. The optimal threshold was selected where Recall is maximized before a significant drop in Precision.
+Predictive maintenance is a high-imbalance task. Precision is deliberately sacrificed to ensure maximum data safety. The optimal threshold was selected to maximize Recall before a significant drop in Precision occurs.
 
 | Metric | Value |
 | :--- | :--- |
